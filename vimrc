@@ -4,10 +4,12 @@ call plug#begin("~/.vim/plugged")
 	Plug 'arcticicestudio/nord-vim'
 	Plug 'vim-airline/vim-airline'
 	Plug 'vim-airline/vim-airline-themes'
+	Plug 'prabirshrestha/vim-lsp'
+	Plug 'mattn/vim-lsp-settings'
 call plug#end()
 
 set guifont=dejavu-nerd\ 14
-
+set mouse=a  
 " Add pointy ro ariline field
 let g:airline_powerline_fonts = 0
 

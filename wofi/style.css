@@ -1,14 +1,16 @@
 * {
 	font-family: "Hack", monospace;
+	border-radius: 10px;
 }
 
 window {
 	background-color: #3B4252;
+	border-radius: 10px;
 }
 
 #input {
 	margin: 5px;
-	border-radius: 0px;
+	border-radius: 10px;
 	border: none;
 	background-color: #3B4252;
 	color: white;
@@ -16,12 +18,14 @@ window {
 
 #inner-box {
 	background-color: #383C4A;
+	border-radius: 10px;
 }
 
 #outer-box {
 	margin: 2px;
 	padding: 10px;
 	background-color: #383C4A;
+	border-radius: 10px;
 }
 
 #scroll {
@@ -35,10 +39,12 @@ window {
 
 #entry:nth-child(even){
 	background-color: #404552;
+	border-radius: 10px;	
 }
 
 #entry:selected {
-	background-color: #4C566A;
+	background-color: #4C566A;	
+	border-radius: 10px;
 }
 
 #text:selected {
